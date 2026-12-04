@@ -1,0 +1,16 @@
+# 敏感配置，不上传
+.env
+
+# Python 虚拟环境与缓存
+path/
+__pycache__/
+*.pyc
+
+# 运行时产物
+logs/
+*.pid
+
+# 编辑器与系统文件
+*.swp
+*.swo
+.DS_Store
